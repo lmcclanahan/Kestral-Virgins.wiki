@@ -1,15 +1,21 @@
 1.[Home](https://github.com/lmcclanahan/Kestral-Virgins/wiki)
 + Server Docs
++ [Kestrel Server](https://github.com/lmcclanahan/Kestral-Virgins/wiki/Kestrel-Server)
 
 ***
 
-+ [Kestrel Server](https://github.com/lmcclanahan/Kestral-Virgins/wiki/Kestrel-Server)
 + ASP.NET Docs
 + [ASPNET Angular Scaffold](https://github.com/lmcclanahan/Kestral-Virgins/wiki/ASPNET-Angular-Scaffold)
+
+***
+
 + DotNetCore Docs
 + [OmniSharp Scaffolding](https://github.com/lmcclanahan/Kestral-Virgins/wiki/OmniSharp-Scaffolding)
 + [Practical ASPNETCore](https://github.com/lmcclanahan/Kestral-Virgins/wiki/Practical-ASPNETCore)
 + [Yoman for ASPNETCore](https://github.com/lmcclanahan/Kestral-Virgins/wiki/Yoman for-ASPNETCore)
+
+***
+
 + SOAP & DotNetCore
 + [Getting Clean with SOAP](https://github.com/lmcclanahan/Kestral-Virgins/wiki/Yoman for-ASPNETCore))
 + [WCFCS for ASP.NET Core 1.0] (https://blogs.msdn.microsoft.com/webdev/2016/06/26/wcf-connected-service-for-net-core-1-0-0-and-asp-net-core-1-0-0-is-now-available/)
