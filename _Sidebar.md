@@ -7,7 +7,7 @@
 + [OmniSharp Scaffolding](https://github.com/lmcclanahan/Kestral-Virgins/wiki/OmniSharp-Scaffolding)
 + [Practical ASPNETCore](https://github.com/lmcclanahan/Kestral-Virgins/wiki/Practical-ASPNETCore)
 + [Yoman for ASPNETCore](https://github.com/lmcclanahan/Kestral-Virgins/wiki/Yoman for-ASPNETCore)
-+ Adapting SOAP API to DotNetCore
++ SOAP & DotNetCore
 + [Getting Clean with SOAP](https://github.com/lmcclanahan/Kestral-Virgins/wiki/Yoman for-ASPNETCore))
 + [WCFCS for ASP.NET Core 1.0] (https://blogs.msdn.microsoft.com/webdev/2016/06/26/wcf-connected-service-for-net-core-1-0-0-and-asp-net-core-1-0-0-is-now-available/)
 + [WCF and Web API Is Dead] (https://blog.tonysneed.com/2016/01/06/wcf-is-dead-long-live-mvc-6/)
